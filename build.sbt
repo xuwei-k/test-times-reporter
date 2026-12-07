@@ -1,7 +1,7 @@
 import sbtrelease.ReleasePlugin.autoImport.ReleaseTransformations._
 
 val sbt2 = scala_version_from_sbt_version.ScalaVersionFromSbtVersion.sbtVersionFromProjectBuildProperties
-def sbt1 = "1.13.1"
+def sbt1 = "1.13.2"
 
 def Scala212 = scala_version_from_sbt_version.ScalaVersionFromSbtVersion(sbt1)
 
